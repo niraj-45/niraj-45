@@ -48,6 +48,12 @@ A blockchain-powered sustainability platform that rewards users with eco tokens 
 
 ---
 
+### 🛍️ Manasbi Collection
+A modern women's fashion e-commerce platform offering a curated collection of traditional and contemporary apparel, including kurtas, sarees, tops, and co-ord sets. Built to deliver a seamless online shopping experience with responsive design, secure ordering, and nationwide delivery across Nepal. :contentReference[oaicite:0]{index=0}
+
+🌐 **Live:** https://manasbicollection.com/
+
+---
 ### 🏨 Sajilo Hostel
 A comprehensive hostel management platform that simplifies hostel discovery, online booking, tenant management, and administrative operations for both students and hostel owners.
 
