@@ -64,13 +64,6 @@ A comprehensive hostel management platform that simplifies hostel discovery, onl
 
 > 💼 These are some of the production applications I've contributed to—from system architecture and full-stack development to AI integration, cloud deployment, and DevOps automation.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/niraj.panta.56)  
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/niraj.panta.45)  
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pantaniraj55@gmail.com) 
-
----
-
 ### 💻 Skills
 
 **🎨 Frontend**
@@ -115,8 +108,19 @@ A comprehensive hostel management platform that simplifies hostel discovery, onl
 
 ---
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+## 🤝 Let's Connect
+
+💼 Open to collaborations
+
+📧 Email: pantaniraj55@gmail.com [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pantaniraj55@gmail.com) 
+
+💬 Feel free to reach out if you'd like to discuss software engineering, AI, DevOps, or exciting project ideas.
+
+---
+
+## 🌐 Socials:
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/niraj.panta.56)  
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/niraj.panta.45)  
 
 ---
 
