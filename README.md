@@ -112,7 +112,7 @@ A comprehensive hostel management platform that simplifies hostel discovery, onl
 
 💼 Open to collaborations
 
-📧 Email: pantaniraj55@gmail.com [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pantaniraj55@gmail.com) 
+📧 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pantaniraj55@gmail.com) : pantaniraj55@gmail.com 
 
 💬 Feel free to reach out if you'd like to discuss software engineering, AI, DevOps, or exciting project ideas.
 
