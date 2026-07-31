@@ -20,8 +20,8 @@ I am a **Full-Stack Developer** with experience in building scalable, high-perfo
 
 ---# 🚀 Featured Projects
 
-### 👗 StyliQ AI
-AI-powered fashion assistant with wardrobe management, AI chatbot, subscriptions, and personalized outfit recommendations.
+### 👗 StyliQ 
+AI-powered mobile application that has a fashion assistant with wardrobe management, AI chatbot, subscriptions, and personalized outfit recommendations.
 
 🔗 **Live:** https://styliq.ai/
 
