@@ -18,40 +18,42 @@ I am a **Full-Stack Developer** with experience in building scalable, high-perfo
 - AI-powered **skin analysis models** & **product recommendation systems**  
 - Proficient in **Docker** for containerized development and deployment
 
----# 🚀 Featured Projects
+# 🚀 Featured Projects
 
-### 👗 StyliQ 
-AI-powered mobile application that has a fashion assistant with wardrobe management, AI chatbot, subscriptions, and personalized outfit recommendations.
+### 👗 StyliQ | Mobile App, Admin Dashboard, Marketing Site
+An AI-powered fashion platform featuring a cross-platform mobile application, intelligent wardrobe management, personalized outfit recommendations, subscription management, and an integrated AI chatbot for styling assistance.
 
-🔗 **Live:** https://styliq.ai/
-
----
-
-### 🧴 Ubiya Derma
-AI-powered skincare platform featuring skin analysis, product recommendations, and an admin dashboard.
-
-🔗 **Live:** https://ubiyaderma.com/
+🌐 **Live:** https://styliq.ai/
 
 ---
 
-### 🛍️ Aafno Shop
-Production-ready e-commerce platform with cloud deployment and scalable architecture.
+### 🧴 Ubiya Derma | E-Commerce Site, AI chatbot, AI skin Analysis
+A complete AI-powered skincare and e-commerce platform that combines skin analysis, personalized product recommendations, secure online shopping, order management, and a comprehensive admin dashboard.
 
-🔗 **Live:** https://aafno.shop/
+🌐 **Live:** https://ubiyaderma.com/
 
 ---
 
-### 💊 Oavana
-Healthcare platform built with modern web technologies and deployed to production.
+### 🛍️ Aafno Shop | E-Commerce Site
+A production-ready e-commerce platform built for seamless online shopping and product delivery, backed by scalable cloud infrastructure, secure payments, and optimized deployment.
 
-🔗 **Live:** https://www.oavana.com/
+🌐 **Live:** https://aafno.shop/
+
+---
+
+### 🌱 OaVana
+A blockchain-powered sustainability platform that rewards users with eco tokens for completing verified climate-positive actions, promoting environmental responsibility through gamification and Web3 technology.
+
+🌐 **Live:** https://www.oavana.com/
 
 ---
 
 ### 🏨 Sajilo Hostel
-Complete hostel management solution with booking and administration features.
+A comprehensive hostel management platform that simplifies hostel discovery, online booking, tenant management, and administrative operations for both students and hostel owners.
 
-🔗 **Live:** https://sajilohostel.com/
+🌐 **Live:** https://sajilohostel.com/
+
+> 💼 These are some of the production applications I've contributed to—from system architecture and full-stack development to AI integration, cloud deployment, and DevOps automation.
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/niraj.panta.56)  
