@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Niraj Panta</h1>
-<h3 align="center">Full-Stack Developer | AI & Cybersecurity Enthusiast</h3>
+<h3 align="center">Full-Stack Developer </h3>
 
-I am a **Full-Stack Developer** with experience in building scalable, high-performance web applications.
+I am a **Full-Stack Developer** with experience in building scalable, high-performance web and mobile applications
 
-🔭 **Currently working on:** Point of Sale (POS) system  
+🔭 **Currently working on:** SaaS Multi-tenant System
 🌱 **Learning:** Cybersecurity to strengthen application security and reliability  
 💬 **Ask me about:** my projects, system architecture, and full-stack development  
 
@@ -11,10 +11,13 @@ I am a **Full-Stack Developer** with experience in building scalable, high-perfo
 
 ## 🛠️ Professional Experience & Skills
 
-- Full-stack development with **SSR-first rendering**  
-- **Next.js + Laravel** integration for modern web applications  
+- Full-stack development
+- **Next.js + Laravel** integration for modern web applications
+- **Next.js + Node.js** integration for web apps
+- **Flutter + Supabase** for mobile apps
 - AI-powered **skin analysis models** & **product recommendation systems**  
-- Proficient in **Docker** for containerized development and deployment  
+- Proficient in **Docker** for containerized development and deployment
+- 
 
 ---
 
@@ -71,9 +74,11 @@ I am a **Full-Stack Developer** with experience in building scalable, high-perfo
 ---
 
 ### 💻 Skills
-**Frontend:** ![HTML](https://img.shields.io/badge/HTML-90%25-brightgreen) ![CSS](https://img.shields.io/badge/CSS-85%25-blue) ![JS](https://img.shields.io/badge/JS-80%25-yellow)  
-**Backend:** ![Node.js](https://img.shields.io/badge/Node-80%25-green) ![Laravel](https://img.shields.io/badge/Laravel-75%25-red)  
+**Frontend:** ![HTML](https://img.shields.io/badge/HTML-90%25-brightgreen) ![CSS](https://img.shields.io/badge/CSS-85%25-blue) ![JS](https://img.shields.io/badge/JS-80%25-yellow), Next.js, Flutter
+**Backend:** ![Node.js](https://img.shields.io/badge/Node-80%25-green) ![Laravel](https://img.shields.io/badge/Laravel-75%25-red) , supabase
+**Database:** Mysql, postgres
 **AI/ML:** ![Python](https://img.shields.io/badge/Python-70%25-blue) ![PyTorch](https://img.shields.io/badge/PyTorch-65%25-orange)
+****
 
 ---
 
