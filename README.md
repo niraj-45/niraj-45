@@ -1,102 +1,80 @@
 <h1 align="center">Hi 👋, I'm Niraj Panta</h1>
-<h3 align="center">Full-Stack Developer</h3>
+<h3 align="center">Full-Stack Developer </h3>
 
-<p align="center">
-I build scalable, high-performance web and mobile applications — from AI-powered product platforms to full-scale e-commerce systems.
-</p>
+I am a **Full-Stack Developer** with experience in building scalable, high-performance web and mobile applications
 
-<p align="center">
-🔭 <b>Currently working on:</b> SaaS Multi-tenant System &nbsp;|&nbsp;
-🌱 <b>Learning:</b> Cybersecurity &nbsp;|&nbsp;
-🤝 <b>Open to:</b> Freelance & collaboration on full-stack / AI projects
-</p>
-
-<p align="center">
-  <a href="mailto:pantaniraj55@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" /></a>
-  <a href="YOUR_RESUME_LINK"><img src="https://img.shields.io/badge/Resume-4285F4?logo=googledocs&logoColor=white" /></a>
-  <a href="https://instagram.com/niraj.panta.45"><img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&logoColor=white" /></a>
-  <a href="https://facebook.com/niraj.panta.56"><img src="https://img.shields.io/badge/Facebook-1877F2?logo=facebook&logoColor=white" /></a>
-</p>
+🔭 **Currently working on:** SaaS Multi-tenant System <br/>
+🌱 **Learning:** Cybersecurity to strengthen application security and reliability  
+💬 **Ask me about:** my projects, system architecture, and full-stack development  
 
 ---
-
+ 
 ## 📊 GitHub Stats
-
+ 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=niraj-45&show_icons=true&theme=radical&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niraj-45&layout=compact&theme=radical&hide_border=true" />
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=radical&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=niraj-45&theme=radical&hide_border=true" />
 </p>
 
-> Replace `YOUR_GITHUB_USERNAME` in the three URLs above with your actual GitHub username to activate these cards.
+---
+
+# 🚀 Featured Projects
+
+### 👗 StyliQ | Mobile App, Admin Dashboard, Marketing Site
+An AI-powered fashion platform featuring a cross-platform mobile application, intelligent wardrobe management, personalized outfit recommendations, subscription management, and an integrated AI chatbot for styling assistance.
+
+🌐 **Live:** https://styliq.ai/
 
 ---
 
-## 🚀 Featured Projects
+### 🧴 Ubiya Derma | E-Commerce Site, AI chatbot, AI skin Analysis
+A complete AI-powered skincare and e-commerce platform that combines skin analysis, personalized product recommendations, secure online shopping, order management, and a comprehensive admin dashboard.
 
-### 👗 StyliQ
-AI-powered fashion platform — cross-platform mobile app with intelligent wardrobe management, personalized outfit recommendations, subscription management, and an AI styling chatbot.
-
-**Stack:** Flutter · Supabase · Next.js (Admin) · AI/ML
-🌐 [styliq.ai](https://styliq.ai/)
-
-<!-- Add a screenshot or short GIF here, e.g.: -->
-<!-- <img src="./assets/styliq-preview.png" width="700" /> -->
+🌐 **Live:** https://ubiyaderma.com/
 
 ---
 
-### 🧴 Ubiya Derma
-AI-powered skincare & e-commerce platform combining skin analysis, personalized product recommendations, secure checkout, and a full admin dashboard.
+### 🛍️ Aafno Shop | E-Commerce Site
+A production-ready e-commerce platform built for seamless online shopping and product delivery, backed by scalable cloud infrastructure, secure payments, and optimized deployment.
 
-**Stack:** Next.js · Node.js · AI/ML (skin analysis model) · PostgreSQL
-🌐 [ubiyaderma.com](https://ubiyaderma.com/)
-
-<!-- <img src="./assets/ubiya-preview.png" width="700" /> -->
-
----
-
-### 🛍️ Aafno Shop
-Production-ready e-commerce platform for online shopping and delivery, backed by scalable cloud infrastructure, secure payments, and optimized deployment.
-
-**Stack:** Next.js · Laravel · MySQL · Docker
-🌐 [aafno.shop](https://aafno.shop/)
+🌐 **Live:** https://aafno.shop/
 
 ---
 
 ### 🌱 OaVana
-Blockchain-powered sustainability platform rewarding users with eco tokens for verified climate-positive actions — gamified, Web3-based environmental responsibility.
+A blockchain-powered sustainability platform that rewards users with eco tokens for completing verified climate-positive actions, promoting environmental responsibility through gamification and Web3 technology.
 
-**Stack:** Next.js · Web3 · Node.js
-🌐 [oavana.com](https://www.oavana.com/)
+🌐 **Live:** https://www.oavana.com/
 
 ---
 
 ### 🛍️ Manasbi Collection
-Modern women's fashion e-commerce platform offering a curated collection of traditional and contemporary apparel — kurtas, sarees, tops, and co-ord sets — with nationwide delivery across Nepal.
+A modern women's fashion e-commerce platform offering a curated collection of traditional and contemporary apparel, including kurtas, sarees, tops, and co-ord sets. Built to deliver a seamless online shopping experience with responsive design, secure ordering, and nationwide delivery across Nepal. :contentReference[oaicite:0]{index=0}
 
-**Stack:** Next.js · Laravel · MySQL
-🌐 [manasbicollection.com](https://manasbicollection.com/)
+🌐 **Live:** https://manasbicollection.com/
 
 ---
-
 ### 🏨 Sajilo Hostel
-Comprehensive hostel management platform simplifying hostel discovery, online booking, tenant management, and admin operations for students and hostel owners.
+A comprehensive hostel management platform that simplifies hostel discovery, online booking, tenant management, and administrative operations for both students and hostel owners.
 
-**Stack:** Next.js · Node.js · PostgreSQL
-🌐 [sajilohostel.com](https://sajilohostel.com/)
+🌐 **Live:** https://sajilohostel.com/
+
+> 💼 These are some of the production applications I've contributed to—from system architecture and full-stack development to AI integration, cloud deployment, and DevOps automation.
+
+## 🌐 Socials:
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/niraj.panta.56)  
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/niraj.panta.45)  
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pantaniraj55@gmail.com) 
 
 ---
 
-> 💼 These are production applications I've contributed to — spanning system architecture, full-stack development, AI integration, cloud deployment, and DevOps automation.
+### 💻 Skills
 
----
+**🎨 Frontend**
 
-## 💻 Tech Stack
-
-**Frontend**
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -106,23 +84,27 @@ Comprehensive hostel management platform simplifying hostel discovery, online bo
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Backend**
+**⚙️ Backend**
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 
-**Database**
+**🗄️ Database**
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-**AI / ML**
+**🤖 AI / ML**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-**DevOps & Cloud**
+**☁️ DevOps & Cloud**
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white)
@@ -133,14 +115,14 @@ Comprehensive hostel management platform simplifying hostel discovery, online bo
 
 ---
 
-## ⚡ Beyond Code
-
-- 🎨 Passionate about pencil sketching and visual art
-- 🎸 Enjoy playing guitar, which fuels creativity and problem-solving
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
 
-<p align="center"><i>✍️ Random Dev Quote</i></p>
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
-</p>
+## ⚡ Beyond Code
+
+- Passionate about **pencil sketching** and **visual art**  
+- Enjoy **playing guitar**, which fuels creativity and problem-solving  
+
+---
