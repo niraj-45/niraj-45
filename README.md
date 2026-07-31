@@ -18,14 +18,40 @@ I am a **Full-Stack Developer** with experience in building scalable, high-perfo
 - AI-powered **skin analysis models** & **product recommendation systems**  
 - Proficient in **Docker** for containerized development and deployment
 
+---# 🚀 Featured Projects
+
+### 👗 StyliQ AI
+AI-powered fashion assistant with wardrobe management, AI chatbot, subscriptions, and personalized outfit recommendations.
+
+🔗 **Live:** https://styliq.ai/
+
 ---
 
-## ⚡ Beyond Code
+### 🧴 Ubiya Derma
+AI-powered skincare platform featuring skin analysis, product recommendations, and an admin dashboard.
 
-- Passionate about **pencil sketching** and **visual art**  
-- Enjoy **playing guitar**, which fuels creativity and problem-solving  
+🔗 **Live:** https://ubiyaderma.com/
 
 ---
+
+### 🛍️ Aafno Shop
+Production-ready e-commerce platform with cloud deployment and scalable architecture.
+
+🔗 **Live:** https://aafno.shop/
+
+---
+
+### 💊 Oavana
+Healthcare platform built with modern web technologies and deployed to production.
+
+🔗 **Live:** https://www.oavana.com/
+
+---
+
+### 🏨 Sajilo Hostel
+Complete hostel management solution with booking and administration features.
+
+🔗 **Live:** https://sajilohostel.com/
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/niraj.panta.56)  
@@ -83,3 +109,9 @@ I am a **Full-Stack Developer** with experience in building scalable, high-perfo
 
 ---
 
+## ⚡ Beyond Code
+
+- Passionate about **pencil sketching** and **visual art**  
+- Enjoy **playing guitar**, which fuels creativity and problem-solving  
+
+---
