@@ -63,6 +63,16 @@ A comprehensive hostel management platform that simplifies hostel discovery, onl
 🌐 **Live:** https://sajilohostel.com/
 
 > 💼 These are some of the production applications I've contributed to—from system architecture and full-stack development to AI integration, cloud deployment, and DevOps automation.
+   ...
+   
+---
+
+## ✍️ Writing
+
+I also write about software development, system architecture, and
+lessons from building real-world applications.
+
+📝 Read my articles: https://lumicalabs.com/blog/author/niraj-pantaaaaaa
 
 ### 💻 Skills
 
