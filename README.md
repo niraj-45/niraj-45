@@ -72,7 +72,7 @@ A comprehensive hostel management platform that simplifies hostel discovery, onl
 I also write about software development, system architecture, and
 lessons from building real-world applications.
 
-📝 Read my articles: https://lumicalabs.com/blog/author/niraj-pantaaaaaa
+📝 Read my articles: https://lumicalabs.com/blog/author/niraj-panta
 
 ### 💻 Skills
 
